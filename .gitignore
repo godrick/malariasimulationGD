@@ -71,3 +71,12 @@ evidence_report_malariasimulationGD.Rmd
 test-scripts/Busia_landscape/lib/msimGD_truth_generation.R
 test-scripts/Busia_landscape/lib/msimGD_truth_generation.R
 /test-scripts/busia-annual-recalibration
+/test-scripts/busia-annual-recalibration_old
+/test-scripts/busia-burnin-diagnostic-20261123
+/test-scripts/busia-independent-calibration
+/test-scripts/busia-tp13-release
+/test-scripts/busia-long-term-diagnostic
+/test-scripts/busia-calibration-figure
+/test-scripts/busia-independent-figure
+/test-scripts/busia-extended-s1
+/test-scripts/busia-pooled-s1
